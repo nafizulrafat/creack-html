@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#131518">
+  <title>Painted Window Tools</title>
+  <style>
+    :root { color-scheme: dark; font: 16px/1.5 system-ui, sans-serif; background: #131518; color: #eef0f2; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px; }
+    main { width: min(680px, 100%); }
+    h1 { margin: 0 0 8px; font-size: clamp(30px, 7vw, 48px); line-height: 1.1; }
+    p { margin: 0 0 24px; color: #a3aab5; }
+    nav { display: grid; gap: 12px; }
+    a { padding: 18px 20px; border: 1px solid #343941; border-radius: 14px; color: inherit; text-decoration: none; background: #1b1e23; }
+    a:hover, a:focus-visible { border-color: #4fb0e6; outline: none; }
+    strong, small { display: block; }
+    small { margin-top: 4px; color: #a3aab5; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Painted Window Tools</h1>
+    <p>Turn a camera view or photo into a hand-painted scene.</p>
+    <nav aria-label="Choose a tool">
+      <a href="live-camera.html"><strong>Live camera</strong><small>Paint a live camera view and capture photos or video.</small></a>
+      <a href="painted-window-editor.html"><strong>Photo editor</strong><small>Upload a photo and adjust its painted window effect.</small></a>
+    </nav>
+  </main>
+</body>
+</html>
